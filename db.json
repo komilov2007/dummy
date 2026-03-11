@@ -1,0 +1,44 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "title": "iPhone 13",
+      "price": 800,
+      "category": "phone",
+      "description": "Apple smartfoni",
+      "image": "https://images.unsplash.com/photo-1603899122634-f086ca5f5ddd?q=80&w=1200&auto=format&fit=crop"
+    },
+    {
+      "id": 2,
+      "title": "Samsung S23",
+      "price": 750,
+      "category": "phone",
+      "description": "Samsung flagman telefoni",
+      "image": "https://images.unsplash.com/photo-1610945265064-0e34e5519bbf?q=80&w=1200&auto=format&fit=crop"
+    },
+    {
+      "id": 3,
+      "title": "MacBook Air",
+      "price": 1200,
+      "category": "laptop",
+      "description": "Yengil va kuchli noutbuk",
+      "image": "https://images.unsplash.com/photo-1517336714739-489689fd1ca8?q=80&w=1200&auto=format&fit=crop"
+    },
+    {
+      "id": 4,
+      "title": "Dell XPS",
+      "price": 1100,
+      "category": "laptop",
+      "description": "Dell premium noutbugi",
+      "image": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?q=80&w=1200&auto=format&fit=crop"
+    },
+    {
+      "id": 5,
+      "title": "AirPods Pro",
+      "price": 250,
+      "category": "accessory",
+      "description": "Simsiz quloqchin",
+      "image": "https://images.unsplash.com/photo-1606220588913-b3aacb4d2f37?q=80&w=1200&auto=format&fit=crop"
+    }
+  ]
+}
